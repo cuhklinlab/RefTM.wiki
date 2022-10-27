@@ -14,7 +14,7 @@ sc_data: Peak-by-Cell count matrix
 
 ref_data: Cell-by-Peak count matrix
 
-And the peaks of the two matrices must be the same. Other than Peak, other feature inputs such as motifs and genomic bins are also acceptable.
+And the peaks of the two matrices must be the same. Other than peak, other feature inputs such as motifs and genomic bins are also acceptable.
 
 ## A. RefTM-LDA workflow on scATAC data guided by aggregating single-cell data.
 

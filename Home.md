@@ -1,4 +1,4 @@
-#Introduction
+# Introduction
 RefTM (Reference-guided Topic Modeling of single-cell chromatin accessibility data) is a reference-guided approach based on topic modeling to analyze scCAS data, which not only utilizes the information in existing bulk chromatin accessibility and annotated scCAS data, but also takes advantage of topic models for single-cell data analysis. 
 RefTM simultaneously models: 1) the shared biological variation among reference data and the target scCAS data; 2) the unique biological variation in scCAS data; 3) other variations from known covariates in scCAS data (enables batch effect correction). 
 RefTM can be expanded to do more general integrative data analysis by setting proper reference data and sc data.
@@ -7,7 +7,7 @@ You can install the released version of package RefTM from Github:
 ```javascript
 devtools::install_github("cuhklinlab/RefTM")
 ```
-#Data format
+# Data format
 Two count matrices should be provided as input, sc_data and ref_data respectively.
 sc_data: Peak-by-Cell count matrix
 ref_data: Cell-by-Peak count matrix

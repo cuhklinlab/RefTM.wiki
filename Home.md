@@ -9,6 +9,7 @@ devtools::install_github("cuhklinlab/RefTM")
 ```
 # Data format
 Two count matrices should be provided as input, sc_data and ref_data respectively.
+
 sc_data: Peak-by-Cell count matrix
 ref_data: Cell-by-Peak count matrix
 And the peaks of the two matrices must be the same. Other than Peak, other feature inputs such as motifs and genomic bins are also acceptable.
